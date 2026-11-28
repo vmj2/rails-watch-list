@@ -1,0 +1,7 @@
+<h1>Mis listas</h1>
+<%= link_to "Nueva lista", new_list_path %>
+<ul>
+  <% @lists.each do |list| %>
+    <li><%= list.name %></li>
+  <% end %>
+</ul>

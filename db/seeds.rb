@@ -7,3 +7,7 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+Movie.find_or_create_by!(title: "Titanic") do |movie|
+  movie.overview = "Dos pasajeros se conocen a bordo del Titanic."
+  movie.rating = 7.9
+end
